@@ -1,0 +1,11 @@
+appointment_id,doctor_name,department,appointment_date,status,patient_name
+1,Dr. Sharma,Cardiology,2026-12-01,Confirmed,Shirisha
+2,Dr. Sharma,Cardiology,2026-12-01,Cancelled,Ravi
+3,Dr. Verma,Neurology,2026-12-02,Completed,Anu
+4,Dr. Verma,Neurology,2026-12-02,No-Show,Teja
+5,Dr. Sharma,Cardiology,2026-12-03,Confirmed,Shirisha
+6,Dr. Rao,Orthopedics,2026-12-03,,Kiran
+7,Dr. Rao,Orthopedics,2026-12-03,Confirmed,Kiran
+8,Dr. Sharma,Cardiology,2026-12-01,Confirmed,Shirisha
+9,Dr. Patel,General,2026-12-04,Completed,Meena
+10,Dr. Patel,General,2026-12-04,Cancelled,Meena
